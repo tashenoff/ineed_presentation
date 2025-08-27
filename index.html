@@ -1,0 +1,1200 @@
+
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INEED Kazakhstan - B2B Модель взаимодействия</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0066CC',
+                        secondary: '#FFD700',
+                        accent: '#06b6d4',
+                        steel: '#64748b',
+                        kz: '#10b981',
+                        dark: '#0f172a',
+                        'slate-800': '#1e293b',
+                        'slate-900': '#0f172a'
+                    },
+                    fontFamily: {
+                        'display': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'glow': '0 0 30px rgba(0, 102, 204, 0.2)',
+                        'glow-lg': '0 0 50px rgba(0, 102, 204, 0.3)',
+                        'card': '0 25px 50px -12px rgba(0, 0, 0, 0.15)',
+                        'card-hover': '0 35px 60px -12px rgba(0, 0, 0, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+<!-- Navigation -->
+<nav class="bg-white/95 backdrop-blur-lg shadow-lg border-b border-gray-100 fixed top-0 w-full z-50 overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 sm:h-20">
+            <div class="flex items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-xl sm:text-3xl font-black text-primary font-display">INEED</span>
+                    <span class="ml-2 sm:ml-4 px-2 sm:px-3 py-1 sm:py-1.5 bg-gradient-to-r from-secondary to-amber-400 text-primary text-xs sm:text-sm font-bold rounded-full shadow-md">
+                        Kazakhstan
+                    </span>
+                </div>
+            </div>
+            <!-- Mobile menu button -->
+            <div class="md:hidden flex items-center">
+                <button class="mobile-menu-button text-steel hover:text-primary focus:outline-none transition-colors duration-200">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            <!-- Desktop menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#model" class="text-steel hover:text-primary transition-all duration-300 font-semibold relative group">
+                    Модель
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#roles" class="text-steel hover:text-primary transition-all duration-300 font-semibold relative group">
+                    Роли
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#functional" class="text-steel hover:text-primary transition-all duration-300 font-semibold relative group">
+                    Функционал
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#process" class="text-steel hover:text-primary transition-all duration-300 font-semibold relative group">
+                    Процессы
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent group-hover:w-full transition-all duration-300"></span>
+                </a>
+                <a href="#market" class="text-steel hover:text-primary transition-all duration-300 font-semibold relative group">
+                    Рынок РК
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent group-hover:w-full transition-all duration-300"></span>
+                </a>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 bg-white/95 backdrop-blur-sm border-t border-gray-100 rounded-b-2xl">
+                <a href="#model" class="block px-4 py-3 text-steel hover:text-primary hover:bg-gray-50 rounded-xl transition-all duration-200">Модель</a>
+                <a href="#roles" class="block px-4 py-3 text-steel hover:text-primary hover:bg-gray-50 rounded-xl transition-all duration-200">Роли</a>
+                <a href="#functional" class="block px-4 py-3 text-steel hover:text-primary hover:bg-gray-50 rounded-xl transition-all duration-200">Функционал</a>
+                <a href="#process" class="block px-4 py-3 text-steel hover:text-primary hover:bg-gray-50 rounded-xl transition-all duration-200">Процессы</a>
+                <a href="#market" class="block px-4 py-3 text-steel hover:text-primary hover:bg-gray-50 rounded-xl transition-all duration-200">Рынок РК</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="pt-16 sm:pt-20 min-h-screen flex items-center relative overflow-hidden bg-gradient-to-br from-primary via-blue-600 to-blue-900 text-white">
+    <!-- Animated Particles -->
+    <canvas id="particles-canvas" class="absolute inset-0 w-full h-full opacity-30 pointer-events-none"></canvas>
+    
+    <!-- Subtle Background Elements -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-1/4 left-1/4 w-64 sm:w-96 h-64 sm:h-96 bg-accent/10 rounded-full blur-3xl animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-48 sm:w-80 h-48 sm:h-80 bg-secondary/10 rounded-full blur-3xl animate-pulse"></div>
+    </div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 w-full relative z-10">
+        <div class="text-center">
+            <!-- Main Title -->
+            <div class="mb-12 sm:mb-16">
+                <div class="text-3xl sm:text-5xl md:text-7xl lg:text-9xl font-black mb-6 sm:mb-8 leading-none font-display">
+                    <div class="bg-gradient-to-r from-white via-accent to-secondary bg-clip-text text-transparent px-2 sm:px-0">
+                        B2B Платформа
+                    </div>
+                    <div class="bg-gradient-to-r from-accent via-white to-secondary bg-clip-text text-transparent -mt-2 sm:-mt-4 lg:-mt-8 px-2 sm:px-0">
+                        металлоторговли
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Description -->
+            <p class="text-base sm:text-xl lg:text-2xl xl:text-3xl mb-12 sm:mb-16 max-w-6xl mx-auto px-4 leading-relaxed text-blue-100 font-light">
+                Цифровая экосистема для всех участников казахстанского рынка металлопроката: 
+                от крупных металлургических комбинатов до локальных строительных компаний
+            </p>
+            
+            <!-- Modern Stats Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 mb-12 sm:mb-16 max-w-7xl mx-auto px-2 sm:px-0">
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-white/10 rounded-2xl sm:rounded-3xl blur-xl group-hover:bg-white/20 transition-all duration-500"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl border border-white/20 hover:border-accent/50 transition-all duration-500 shadow-card hover:shadow-glow transform hover:scale-105">
+                        <div class="text-2xl sm:text-3xl lg:text-4xl font-black text-secondary group-hover:scale-110 transition-transform duration-500 mb-2">$12.8B</div>
+                        <div class="text-sm sm:text-base lg:text-lg font-medium text-blue-200 group-hover:text-white transition-colors duration-500">Рынок металла РК</div>
+                    </div>
+                </div>
+                
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-white/10 rounded-2xl sm:rounded-3xl blur-xl group-hover:bg-white/20 transition-all duration-500"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl border border-white/20 hover:border-accent/50 transition-all duration-500 shadow-card hover:shadow-glow transform hover:scale-105">
+                        <div class="text-2xl sm:text-3xl lg:text-4xl font-black text-secondary group-hover:scale-110 transition-transform duration-500 mb-2">450+</div>
+                        <div class="text-sm sm:text-base lg:text-lg font-medium text-blue-200 group-hover:text-white transition-colors duration-500">Металлоторговых<br class="hidden sm:block">компаний</div>
+                    </div>
+                </div>
+                
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-white/10 rounded-2xl sm:rounded-3xl blur-xl group-hover:bg-white/20 transition-all duration-500"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl border border-white/20 hover:border-accent/50 transition-all duration-500 shadow-card hover:shadow-glow transform hover:scale-105">
+                        <div class="text-2xl sm:text-3xl lg:text-4xl font-black text-secondary group-hover:scale-110 transition-transform duration-500 mb-2">2500+</div>
+                        <div class="text-sm sm:text-base lg:text-lg font-medium text-blue-200 group-hover:text-white transition-colors duration-500">Строительных<br class="hidden sm:block">компаний</div>
+                    </div>
+                </div>
+                
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-white/10 rounded-2xl sm:rounded-3xl blur-xl group-hover:bg-white/20 transition-all duration-500"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl p-4 sm:p-6 lg:p-8 rounded-2xl sm:rounded-3xl border border-white/20 hover:border-accent/50 transition-all duration-500 shadow-card hover:shadow-glow transform hover:scale-105">
+                        <div class="text-2xl sm:text-3xl lg:text-4xl font-black text-secondary group-hover:scale-110 transition-transform duration-500 mb-2">85%</div>
+                        <div class="text-sm sm:text-base lg:text-lg font-medium text-blue-200 group-hover:text-white transition-colors duration-500">Цифровизация<br class="hidden sm:block">процессов</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Modern Scroll Indicator -->
+            <div class="flex justify-center">
+                <div class="relative">
+                    <div class="w-6 h-12 border-2 border-accent rounded-full flex justify-center animate-bounce">
+                        <div class="w-1 h-4 bg-accent rounded-full mt-2 animate-pulse"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Business Model -->
+<section id="model" class="py-16 sm:py-24 bg-white overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 sm:mb-20">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black mb-6 sm:mb-8 text-primary font-display px-4 sm:px-0">Модель взаимодействия B2B</h2>
+            <p class="text-lg sm:text-xl lg:text-2xl text-gray-700 max-w-4xl mx-auto px-4 sm:px-0">
+                Цифровая экосистема объединяет всех участников казахстанского металлорынка
+            </p>
+        </div>
+        
+        <!-- Ecosystem Diagram -->
+        <div class="bg-gradient-to-br from-gray-50 to-blue-50 p-12 rounded-3xl shadow-2xl mb-20 border border-gray-100">
+            <h3 class="text-3xl font-bold mb-12 text-center text-primary">Экосистема участников рынка металла</h3>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Producers -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-green-100 to-green-200 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative bg-white p-8 rounded-2xl text-center border-2 border-green-200 hover:border-green-400 transition-all duration-500 shadow-lg hover:shadow-xl transform hover:scale-105">
+                        <i class="fas fa-industry text-green-600 text-5xl mb-4 group-hover:animate-pulse"></i>
+                        <h4 class="font-bold text-green-800 text-xl mb-3">Производители</h4>
+                        <p class="text-green-600 text-sm">АрселорМиттал Темиртау, Казахстанская Магнитка</p>
+                    </div>
+                </div>
+                
+                <!-- Distributors -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-200 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative bg-white p-8 rounded-2xl text-center border-2 border-blue-200 hover:border-blue-400 transition-all duration-500 shadow-lg hover:shadow-xl transform hover:scale-105">
+                        <i class="fas fa-truck text-blue-600 text-5xl mb-4 group-hover:animate-pulse"></i>
+                        <h4 class="font-bold text-blue-800 text-xl mb-3">Дистрибьюторы</h4>
+                        <p class="text-blue-600 text-sm">Крупные металлоторговые компании</p>
+                    </div>
+                </div>
+                
+                <!-- Traders -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-orange-100 to-orange-200 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative bg-white p-8 rounded-2xl text-center border-2 border-orange-200 hover:border-orange-400 transition-all duration-500 shadow-lg hover:shadow-xl transform hover:scale-105">
+                        <i class="fas fa-handshake text-orange-600 text-5xl mb-4 group-hover:animate-pulse"></i>
+                        <h4 class="font-bold text-orange-800 text-xl mb-3">Трейдеры</h4>
+                        <p class="text-orange-600 text-sm">Региональные поставщики металлопроката</p>
+                    </div>
+                </div>
+                
+                <!-- End Users -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative bg-white p-8 rounded-2xl text-center border-2 border-purple-200 hover:border-purple-400 transition-all duration-500 shadow-lg hover:shadow-xl transform hover:scale-105">
+                        <i class="fas fa-building text-purple-600 text-5xl mb-4 group-hover:animate-pulse"></i>
+                        <h4 class="font-bold text-purple-800 text-xl mb-3">Потребители</h4>
+                        <p class="text-purple-600 text-sm">Стройкомпании, заводы, проектировщики</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Value Proposition -->
+        <div class="grid lg:grid-cols-3 gap-10">
+            <div class="group bg-gradient-to-br from-green-50 to-green-100 p-10 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105">
+                <i class="fas fa-chart-line text-green-600 text-5xl mb-6 group-hover:animate-pulse"></i>
+                <h3 class="text-2xl font-bold text-green-800 mb-4">Прозрачность рынка</h3>
+                <p class="text-green-700 text-lg leading-relaxed">
+                    Единая платформа отображает реальные цены на металлопрокат по всему Казахстану, 
+                    исключая ценовые манипуляции и серые схемы.
+                </p>
+            </div>
+            
+            <div class="group bg-gradient-to-br from-blue-50 to-blue-100 p-10 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105">
+                <i class="fas fa-shield-alt text-blue-600 text-5xl mb-6 group-hover:animate-pulse"></i>
+                <h3 class="text-2xl font-bold text-blue-800 mb-4">Качество сделок</h3>
+                <p class="text-blue-700 text-lg leading-relaxed">
+                    Система рейтингов и отзывов обеспечивает высокое качество поставщиков 
+                    и снижает риски для покупателей металлопроката.
+                </p>
+            </div>
+            
+            <div class="group bg-gradient-to-br from-purple-50 to-purple-100 p-10 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105">
+                <i class="fas fa-clock text-purple-600 text-5xl mb-6 group-hover:animate-pulse"></i>
+                <h3 class="text-2xl font-bold text-purple-800 mb-4">Скорость сделок</h3>
+                <p class="text-purple-700 text-lg leading-relaxed">
+                    Автоматизация процессов сокращает время от заявки до поставки металла 
+                    с 5-7 дней до 24-48 часов.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Model -->
+<section class="py-16 sm:py-24 bg-gradient-to-br from-green-50 to-blue-50 overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl font-black mb-8 text-primary font-display">Модель ценообразования</h2>
+            <p class="text-2xl text-gray-700">Справедливая система для всех участников рынка металла</p>
+        </div>
+        
+        <div class="grid lg:grid-cols-2 gap-12">
+            <!-- For Buyers -->
+            <div class="bg-white p-10 rounded-3xl shadow-2xl border-4 border-green-200 transform hover:scale-105 transition-all duration-500">
+                <div class="text-center mb-8">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shopping-cart text-3xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-green-600 mb-4">Для заказчиков</h3>
+                    <div class="text-5xl font-black text-green-700 mb-4">БЕСПЛАТНО</div>
+                    <div class="text-2xl text-green-600 font-semibold">навсегда</div>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Неограниченное размещение тендеров</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Получение коммерческих предложений</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Сравнение и выбор поставщиков</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Аналитика и отчеты по закупкам</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-green-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Проверка контрагентов через ADATA</span>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-6 bg-green-50 rounded-2xl">
+                    <p class="text-green-700 text-center font-semibold text-lg">
+                        💡 Заказчики привлекают поставщиков на платформу - поэтому для них всегда бесплатно!
+                    </p>
+                </div>
+            </div>
+            
+            <!-- For Suppliers -->
+            <div class="bg-white p-10 rounded-3xl shadow-2xl border-4 border-orange-200 transform hover:scale-105 transition-all duration-500">
+                <div class="text-center mb-8">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-store text-3xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-orange-600 mb-4">Для трейдеров</h3>
+                    <div class="text-4xl font-black text-orange-700 mb-4">Система баллов</div>
+                    <div class="text-xl text-orange-600 font-semibold">покупаешь баллы → тратишь на отклики</div>
+                </div>
+                
+                <div class="space-y-6 mb-8">
+                    <div class="bg-orange-50 p-6 rounded-2xl border border-orange-200">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="font-semibold text-orange-800 text-lg">Пополнение баланса</span>
+                            <span class="text-orange-600 font-bold text-xl">от 10,000₸</span>
+                        </div>
+                        <p class="text-orange-600">1 балл = 100₸ • Минимум 100 баллов</p>
+                    </div>
+                    
+                    <div class="bg-orange-50 p-6 rounded-2xl border border-orange-200">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="font-semibold text-orange-800 text-lg">Стоимость отклика</span>
+                            <span class="text-orange-600 font-bold text-xl">5-20 баллов</span>
+                        </div>
+                        <p class="text-orange-600">Зависит от суммы тендера • 500₸ - 2,000₸</p>
+                    </div>
+                    
+                    <div class="bg-orange-50 p-6 rounded-2xl border border-orange-200">
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="font-semibold text-orange-800 text-lg">Возврат при выигрыше</span>
+                            <span class="text-orange-600 font-bold text-xl">50% баллов</span>
+                        </div>
+                        <p class="text-orange-600">Мотивация качественных предложений</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-3">
+                    <div class="flex items-center">
+                        <i class="fas fa-coins text-orange-500 mr-4 text-xl"></i>
+                        <span class="text-lg">ТОЛЬКО 1 отклик от компании на тендер</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-coins text-orange-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Управление каталогом продукции</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-coins text-orange-500 mr-4 text-xl"></i>
+                        <span class="text-lg">CRM система для клиентов</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-coins text-orange-500 mr-4 text-xl"></i>
+                        <span class="text-lg">Статистика и аналитика участия</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Example calculation -->
+        <div class="mt-20 bg-white p-10 rounded-3xl shadow-2xl">
+            <h3 class="text-3xl font-bold mb-10 text-center text-primary">Пример расчета для трейдера</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-blue-50 rounded-2xl transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl font-bold text-blue-600 mb-4">100,000₸</div>
+                    <div class="text-blue-600 mb-2 text-xl font-semibold">Пополнение баланса</div>
+                    <div class="text-gray-600">= 1,000 баллов</div>
+                </div>
+                <div class="text-center p-8 bg-orange-50 rounded-2xl transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl font-bold text-orange-600 mb-4">100 откликов</div>
+                    <div class="text-orange-600 mb-2 text-xl font-semibold">Участие в тендерах</div>
+                    <div class="text-gray-600">по 10 баллов за отклик</div>
+                </div>
+                <div class="text-center p-8 bg-green-50 rounded-2xl transform hover:scale-105 transition-all duration-300">
+                    <div class="text-4xl font-bold text-green-600 mb-4">15 сделок</div>
+                    <div class="text-green-600 mb-2 text-xl font-semibold">Выиграно тендеров</div>
+                    <div class="text-gray-600">возврат 75 баллов</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- User Roles -->
+<section id="roles" class="py-16 sm:py-24 bg-gradient-to-br from-primary via-blue-600 to-blue-900 text-white overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl font-black mb-8 text-white font-display">Роли пользователей платформы</h2>
+            <p class="text-2xl text-blue-200 max-w-4xl mx-auto">Каждый участник получает персонализированный функционал</p>
+        </div>
+        
+        <div class="space-y-8 lg:grid lg:grid-cols-2 lg:gap-12 lg:space-y-0">
+            <!-- Buyers Side -->
+            <div class="bg-white/10 backdrop-blur-lg p-10 rounded-3xl shadow-2xl border border-white/20">
+                <h3 class="text-3xl font-bold mb-8 text-blue-200 text-center">
+                    <i class="fas fa-shopping-cart mr-4"></i>Покупатели металла
+                </h3>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-blue-400 pl-6">
+                        <h4 class="text-xl font-bold text-blue-300 mb-3">
+                            <i class="fas fa-hard-hat mr-2"></i>Снабженцы строительных компаний
+                        </h4>
+                        <p class="text-blue-100 mb-3">
+                            Специалисты по закупкам металлопроката для строительных проектов
+                        </p>
+                        <ul class="text-blue-200 space-y-1 text-sm">
+                            <li>• Размещение тендеров на арматуру, балки, листовой прокат</li>
+                            <li>• Сравнение предложений от поставщиков</li>
+                            <li>• Контроль качества и сроков поставки</li>
+                            <li>• Управление бюджетом закупок</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-l-4 border-green-400 pl-6">
+                        <h4 class="text-xl font-bold text-green-300 mb-3">
+                            <i class="fas fa-cogs mr-2"></i>Закупщики промышленных предприятий
+                        </h4>
+                        <p class="text-blue-100 mb-3">
+                            Сотрудники заводов и фабрик, закупающие металл для производства
+                        </p>
+                        <ul class="text-blue-200 space-y-1 text-sm">
+                            <li>• Заказ специализированного металлопроката</li>
+                            <li>• Планирование поставок под производственный цикл</li>
+                            <li>• Контроль соответствия ГОСТам РК</li>
+                            <li>• Интеграция с ERP-системами</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-l-4 border-purple-400 pl-6">
+                        <h4 class="text-xl font-bold text-purple-300 mb-3">
+                            <i class="fas fa-drafting-compass mr-2"></i>Представители проектных организаций
+                        </h4>
+                        <p class="text-blue-100 mb-3">
+                            Инженеры и архитекторы, планирующие металлоконструкции
+                        </p>
+                        <ul class="text-blue-200 space-y-1 text-sm">
+                            <li>• Расчет потребности в металлопрокате</li>
+                            <li>• Техническое согласование с поставщиками</li>
+                            <li>• Контроль качества металлоконструкций</li>
+                            <li>• Оптимизация проектных решений</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sellers Side -->
+            <div class="bg-white/10 backdrop-blur-lg p-10 rounded-3xl shadow-2xl border border-white/20">
+                <h3 class="text-3xl font-bold mb-8 text-orange-200 text-center">
+                    <i class="fas fa-store mr-4"></i>Поставщики металла
+                </h3>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-red-400 pl-6">
+                        <h4 class="text-xl font-bold text-red-300 mb-3">
+                            <i class="fas fa-industry mr-2"></i>Производители металлопроката
+                        </h4>
+                        <p class="text-blue-100 mb-3">
+                            АрселорМиттал Темиртау, Казахстанская Магнитка и другие заводы
+                        </p>
+                        <ul class="text-blue-200 space-y-1 text-sm">
+                            <li>• Прямые продажи без посредников</li>
+                            <li>• Управление производственными мощностями</li>
+                            <li>• Планирование выпуска продукции</li>
+                            <li>• Контроль качества на всех этапах</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-l-4 border-orange-400 pl-6">
+                        <h4 class="text-xl font-bold text-orange-300 mb-3">
+                            <i class="fas fa-truck-loading mr-2"></i>Дистрибьюторы и трейдеры
+                        </h4>
+                        <p class="text-blue-100 mb-3">
+                            Региональные торговые компании металлопроката
+                        </p>
+                        <ul class="text-blue-200 space-y-1 text-sm">
+                            <li>• Участие в тендерах (один отклик от компании!)</li>
+                            <li>• Управление складскими запасами</li>
+                            <li>• Логистическое планирование</li>
+                            <li>• Работа с дебиторской задолженностью</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-l-4 border-yellow-400 pl-6">
+                        <h4 class="text-xl font-bold text-yellow-300 mb-3">
+                            <i class="fas fa-warehouse mr-2"></i>Владельцы металлобаз
+                        </h4>
+                        <p class="text-blue-100 mb-3">
+                            Локальные поставщики металлопроката в регионах РК
+                        </p>
+                        <ul class="text-blue-200 space-y-1 text-sm">
+                            <li>• Продажа складских остатков</li>
+                            <li>• Предложение услуг по резке и доставке</li>
+                            <li>• Работа с мелкооптовыми клиентами</li>
+                            <li>• Региональное партнерство</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Functional Features -->
+<section id="functional" class="py-16 sm:py-24 bg-white overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl font-black mb-8 text-primary font-display">Функционал платформы INEED</h2>
+            <p class="text-2xl text-gray-700">Полный цикл B2B торговли металлопрокатом</p>
+        </div>
+        
+        <!-- Core Functions -->
+        <div class="grid lg:grid-cols-2 gap-16 mb-20">
+            <!-- For Buyers -->
+            <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-10 rounded-3xl shadow-2xl">
+                <h3 class="text-3xl font-bold mb-8 text-blue-800">
+                    <i class="fas fa-shopping-cart mr-4"></i>Функции для покупателей
+                </h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-blue-800 mb-3 text-xl">
+                            <i class="fas fa-file-alt text-blue-600 mr-3"></i>Создание тендеров
+                        </h4>
+                        <p class="text-blue-600">
+                            Детальное описание потребности: тип металла, ГОСТ, объем, сроки, 
+                            место доставки, техническое задание
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-blue-800 mb-3 text-xl">
+                            <i class="fas fa-balance-scale text-blue-600 mr-3"></i>Сравнение предложений
+                        </h4>
+                        <p class="text-blue-600">
+                            Автоматическое сравнение по цене, срокам, качеству поставщика, 
+                            условиям оплаты и доставки
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-blue-800 mb-3 text-xl">
+                            <i class="fas fa-certificate text-blue-600 mr-3"></i>Контроль качества
+                        </h4>
+                        <p class="text-blue-600">
+                            Проверка сертификатов соответствия РК, паспортов качества, 
+                            лабораторных заключений
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-blue-800 mb-3 text-xl">
+                            <i class="fas fa-chart-line text-blue-600 mr-3"></i>Аналитика закупок
+                        </h4>
+                        <p class="text-blue-600">
+                            Отчеты по закупкам, динамика цен на металл, KPI поставщиков, 
+                            экономия бюджета
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- For Sellers -->
+            <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-10 rounded-3xl shadow-2xl">
+                <h3 class="text-3xl font-bold mb-8 text-orange-800">
+                    <i class="fas fa-store mr-4"></i>Функции для поставщиков
+                </h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-orange-800 mb-3 text-xl">
+                            <i class="fas fa-eye text-orange-600 mr-3"></i>Просмотр тендеров
+                        </h4>
+                        <p class="text-orange-600">
+                            Фильтрация по типу металла, региону, объему заказа, 
+                            срокам поставки. Push-уведомления о новых тендерах
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-orange-800 mb-3 text-xl">
+                            <i class="fas fa-hand-paper text-orange-600 mr-3"></i>Подача заявок (1 от компании!)
+                        </h4>
+                        <p class="text-orange-600">
+                            <strong>УНИКАЛЬНО:</strong> Система блокирует повторные заявки от сотрудников 
+                            одной компании на один тендер
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-orange-800 mb-3 text-xl">
+                            <i class="fas fa-boxes text-orange-600 mr-3"></i>Управление каталогом
+                        </h4>
+                        <p class="text-orange-600">
+                            Загрузка прайс-листов, остатков на складе, технических характеристик, 
+                            фото продукции
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-semibold text-orange-800 mb-3 text-xl">
+                            <i class="fas fa-handshake text-orange-600 mr-3"></i>CRM для клиентов
+                        </h4>
+                        <p class="text-orange-600">
+                            База постоянных клиентов, история сделок, персональные условия, 
+                            автоматические уведомления
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Additional Features -->
+        <div class="bg-gradient-to-br from-gray-50 to-blue-50 p-12 rounded-3xl shadow-2xl">
+            <h3 class="text-3xl font-bold mb-12 text-center text-primary">Дополнительные возможности</h3>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center group">
+                    <i class="fas fa-mobile-alt text-6xl text-primary mb-6 group-hover:animate-pulse"></i>
+                    <h4 class="text-2xl font-bold mb-4 text-primary">Мобильное приложение</h4>
+                    <p class="text-gray-700 text-lg">
+                        iOS/Android приложения для оперативной работы с тендерами в пути
+                    </p>
+                </div>
+                
+                <div class="text-center group">
+                    <i class="fas fa-link text-6xl text-primary mb-6 group-hover:animate-pulse"></i>
+                    <h4 class="text-2xl font-bold mb-4 text-primary">API интеграции</h4>
+                    <p class="text-gray-700 text-lg">
+                        Подключение к ADATA сервису проверки контрагентов по БИН, SAP, складским и логистическим системам
+                    </p>
+                </div>
+                
+                <div class="text-center group">
+                    <i class="fas fa-robot text-6xl text-primary mb-6 group-hover:animate-pulse"></i>
+                    <h4 class="text-2xl font-bold mb-4 text-primary">AI-помощник</h4>
+                    <p class="text-gray-700 text-lg">
+                        Умные рекомендации по выбору поставщиков и оптимизации закупок
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Business Process -->
+<section id="process" class="py-16 sm:py-24 bg-gray-100 overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl font-black mb-8 text-primary font-display">Процесс работы на платформе</h2>
+            <p class="text-2xl text-gray-700">От заявки до поставки за 5 простых шагов</p>
+        </div>
+        
+        <!-- Mobile/Tablet Version -->
+        <div class="block lg:hidden space-y-8">
+            <!-- Step 1 -->
+            <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg">
+                        1
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-2xl flex-1 transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-xl font-bold text-blue-600 mb-3">
+                        <i class="fas fa-edit mr-2"></i>1. Создание тендера
+                    </h3>
+                    <p class="text-gray-600 mb-3">
+                        Снабженец создает детальную заявку: "Требуется 150 тонн арматуры А500С Ø12-20мм, 
+                        ГОСТ 34028-2016, доставка до Алматы, срок 14 дней"
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        Среднее время: 15 минут
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step 2 -->
+            <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg">
+                        2
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-2xl flex-1 transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-xl font-bold text-orange-600 mb-3">
+                        <i class="fas fa-bell mr-2"></i>2. Уведомления поставщикам
+                    </h3>
+                    <p class="text-gray-600 mb-3">
+                        Система автоматически уведомляет подходящих трейдеров металла. 
+                        <strong>Каждая компания может подать только ОДНУ заявку!</strong>
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        Мгновенно через Push, Email, SMS
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step 3 -->
+            <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg">
+                        3
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-2xl flex-1 transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-xl font-bold text-green-600 mb-3">
+                        <i class="fas fa-file-contract mr-2"></i>3. Подача предложений
+                    </h3>
+                    <p class="text-gray-600 mb-3">
+                        Трейдеры подают коммерческие предложения: цена 285,000₸/тонна, 
+                        доставка 7 дней, оплата 30% предоплата. Система блокирует дубли от одной компании.
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        Срок подачи: 2-5 дней
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step 4 -->
+            <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg">
+                        4
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-2xl flex-1 transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-xl font-bold text-purple-600 mb-3">
+                        <i class="fas fa-trophy mr-2"></i>4. Выбор победителя
+                    </h3>
+                    <p class="text-gray-600 mb-3">
+                        Снабженец сравнивает предложения по цене, срокам, рейтингу поставщика 
+                        и выбирает оптимальное. Автоматическое уведомление всех участников.
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        Время принятия решения: 1-3 дня
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step 5 -->
+            <div class="flex items-start space-x-4">
+                <div class="flex-shrink-0">
+                    <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center font-bold text-lg">
+                        5
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-2xl flex-1 transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-xl font-bold text-red-600 mb-3">
+                        <i class="fas fa-truck mr-2"></i>5. Исполнение и доставка
+                    </h3>
+                    <p class="text-gray-600 mb-3">
+                        Поставщик организует производство/отгрузку, покупатель отслеживает статус. 
+                        Документооборот и оплата через платформу.
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        Срок поставки: 7-21 день
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Desktop Version -->
+        <div class="hidden lg:block relative">
+            <!-- Timeline -->
+            <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary opacity-20"></div>
+            
+            <div class="space-y-20">
+                <!-- Step 1 -->
+                <div class="flex items-center">
+                    <div class="w-1/2 pr-8 text-right">
+                        <div class="bg-white p-8 rounded-3xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+                            <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                                <i class="fas fa-edit mr-2"></i>1. Создание тендера
+                            </h3>
+                            <p class="text-gray-600 mb-4 text-lg">
+                                Снабженец создает детальную заявку: "Требуется 150 тонн арматуры А500С Ø12-20мм, 
+                                ГОСТ 34028-2016, доставка до Алматы, срок 14 дней"
+                            </p>
+                            <div class="text-gray-500">
+                                Среднее время: 15 минут
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl shadow-glow">
+                            1
+                        </div>
+                    </div>
+                    <div class="w-1/2 pl-8"></div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="flex items-center">
+                    <div class="w-1/2 pr-8"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl shadow-glow">
+                            2
+                        </div>
+                    </div>
+                    <div class="w-1/2 pl-8">
+                        <div class="bg-white p-8 rounded-3xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+                            <h3 class="text-2xl font-bold text-orange-600 mb-4">
+                                <i class="fas fa-bell mr-2"></i>2. Уведомления поставщикам
+                            </h3>
+                            <p class="text-gray-600 mb-4 text-lg">
+                                Система автоматически уведомляет подходящих трейдеров металла. 
+                                <strong>Каждая компания может подать только ОДНУ заявку!</strong>
+                            </p>
+                            <div class="text-gray-500">
+                                Мгновенно через Push, Email, SMS
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="flex items-center">
+                    <div class="w-1/2 pr-8 text-right">
+                        <div class="bg-white p-8 rounded-3xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+                            <h3 class="text-2xl font-bold text-green-600 mb-4">
+                                <i class="fas fa-file-contract mr-2"></i>3. Подача предложений
+                            </h3>
+                            <p class="text-gray-600 mb-4 text-lg">
+                                Трейдеры подают коммерческие предложения: цена 285,000₸/тонна, 
+                                доставка 7 дней, оплата 30% предоплата. Система блокирует дубли от одной компании.
+                            </p>
+                            <div class="text-gray-500">
+                                Срок подачи: 2-5 дней
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl shadow-glow">
+                            3
+                        </div>
+                    </div>
+                    <div class="w-1/2 pl-8"></div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="flex items-center">
+                    <div class="w-1/2 pr-8"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl shadow-glow">
+                            4
+                        </div>
+                    </div>
+                    <div class="w-1/2 pl-8">
+                        <div class="bg-white p-8 rounded-3xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+                            <h3 class="text-2xl font-bold text-purple-600 mb-4">
+                                <i class="fas fa-trophy mr-2"></i>4. Выбор победителя
+                            </h3>
+                            <p class="text-gray-600 mb-4 text-lg">
+                                Снабженец сравнивает предложения по цене, срокам, рейтингу поставщика 
+                                и выбирает оптимальное. Автоматическое уведомление всех участников.
+                            </p>
+                            <div class="text-gray-500">
+                                Время принятия решения: 1-3 дня
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="flex items-center">
+                    <div class="w-1/2 pr-8 text-right">
+                        <div class="bg-white p-8 rounded-3xl shadow-2xl transform hover:scale-105 transition-all duration-300">
+                            <h3 class="text-2xl font-bold text-red-600 mb-4">
+                                <i class="fas fa-truck mr-2"></i>5. Исполнение и доставка
+                            </h3>
+                            <p class="text-gray-600 mb-4 text-lg">
+                                Поставщик организует производство/отгрузку, покупатель отслеживает статус. 
+                                Документооборот и оплата через платформу.
+                            </p>
+                            <div class="text-gray-500">
+                                Срок поставки: 7-21 день
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center font-bold text-xl shadow-glow">
+                            5
+                        </div>
+                    </div>
+                    <div class="w-1/2 pl-8"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Kazakhstan Market -->
+<section id="market" class="py-16 sm:py-24 bg-white overflow-x-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl font-black mb-8 text-primary font-display">Рынок Республики Казахстан</h2>
+            <p class="text-2xl text-gray-700">Огромный потенциал казахстанской металлургии</p>
+        </div>
+        
+        <div class="grid lg:grid-cols-2 gap-16 mb-20">
+            <!-- Market Stats -->
+            <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-10 rounded-3xl shadow-2xl">
+                <h3 class="text-3xl font-bold mb-8 text-primary">Ключевые показатели рынка</h3>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center justify-between p-6 bg-white rounded-2xl shadow-lg">
+                        <span class="font-semibold text-xl">Объем рынка металлопроката</span>
+                        <span class="text-3xl font-bold text-primary">$12.8B</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between p-6 bg-white rounded-2xl shadow-lg">
+                        <span class="font-semibold text-xl">Рост рынка (ежегодно)</span>
+                        <span class="text-3xl font-bold text-green-600">+7.2%</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between p-6 bg-white rounded-2xl shadow-lg">
+                        <span class="font-semibold text-xl">Экспорт металлопродукции</span>
+                        <span class="text-3xl font-bold text-orange-600">$4.1B</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between p-6 bg-white rounded-2xl shadow-lg">
+                        <span class="font-semibold text-xl">Доля в ВВП РК</span>
+                        <span class="text-3xl font-bold text-purple-600">8.5%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Key Players -->
+            <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-10 rounded-3xl shadow-2xl">
+                <h3 class="text-3xl font-bold mb-8 text-primary">Ключевые игроки</h3>
+                
+                <div class="space-y-6">
+                    <div class="border-l-4 border-red-500 pl-6 bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-bold text-red-800 text-xl mb-2">АрселорМиттал Темиртау</h4>
+                        <p class="text-red-600">Крупнейший производитель стали в РК (5.2 млн тонн/год)</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-blue-500 pl-6 bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-bold text-blue-800 text-xl mb-2">Kazakhmys Corporation</h4>
+                        <p class="text-blue-600">Медная и стальная продукция, металлообработка</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-green-500 pl-6 bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-bold text-green-800 text-xl mb-2">Казахстанская Магнитка</h4>
+                        <p class="text-green-600">Производство чугуна, стали, металлопроката</p>
+                    </div>
+                    
+                    <div class="border-l-4 border-orange-500 pl-6 bg-white p-6 rounded-2xl shadow-lg">
+                        <h4 class="font-bold text-orange-800 text-xl mb-2">Региональные трейдеры</h4>
+                        <p class="text-orange-600">450+ торговых компаний по всему Казахстану</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Regional Coverage -->
+        <div class="bg-gradient-to-br from-gray-50 to-blue-50 p-12 rounded-3xl shadow-2xl">
+            <h3 class="text-3xl font-bold mb-12 text-center text-primary">Региональное покрытие</h3>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center group">
+                    <i class="fas fa-city text-6xl mb-6 text-primary group-hover:animate-pulse"></i>
+                    <h4 class="text-2xl font-bold mb-4 text-primary">Крупные города</h4>
+                    <p class="text-gray-700 text-lg">Алматы, Нур-Султан, Шымкент, Караганда</p>
+                </div>
+                
+                <div class="text-center group">
+                    <i class="fas fa-industry text-6xl mb-6 text-primary group-hover:animate-pulse"></i>
+                    <h4 class="text-2xl font-bold mb-4 text-primary">Промышленные регионы</h4>
+                    <p class="text-gray-700 text-lg">Карагандинская, Павлодарская, Костанайская области</p>
+                </div>
+                
+                <div class="text-center group">
+                    <i class="fas fa-hammer text-6xl mb-6 text-primary group-hover:animate-pulse"></i>
+                    <h4 class="text-2xl font-bold mb-4 text-primary">Строительные хабы</h4>
+                    <p class="text-gray-700 text-lg">Атырау, Актау, Усть-Каменогорск, Семей</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gradient-to-t from-slate-900 to-primary py-16 border-t border-blue-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+            <div class="flex items-center justify-center mb-8">
+                <i class="fas fa-industry text-4xl text-secondary mr-4"></i>
+                <span class="text-4xl font-black text-white font-display">INEED KAZAKHSTAN</span>
+            </div>
+            <p class="text-xl text-blue-200 mb-12 max-w-3xl mx-auto">
+                Цифровая B2B платформа металлоторговли для Республики Казахстан
+            </p>
+            
+            <div class="border-t border-blue-400/20 pt-8">
+                <p class="text-blue-200">
+                    © 2025 INEED Kazakhstan. Инновационная B2B платформа металлоторговли РК.
+                </p>
+                <p class="text-sm text-blue-300/70 mt-2">
+                    Соответствует требованиям законодательства Республики Казахстан
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Particles Animation
+    function initParticles() {
+        const canvas = document.getElementById('particles-canvas');
+        if (!canvas) return;
+        
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let animationFrameId;
+        
+        function resizeCanvas() {
+            canvas.width = Math.min(canvas.offsetWidth, window.innerWidth);
+            canvas.height = Math.min(canvas.offsetHeight, window.innerHeight);
+        }
+        
+        class Particle {
+            constructor(x, y) {
+                this.x = x || Math.random() * canvas.width;
+                this.y = y || Math.random() * canvas.height;
+                this.vx = (Math.random() - 0.5) * 0.8;
+                this.vy = (Math.random() - 0.5) * 0.8;
+                this.radius = Math.random() * 3 + 1;
+                this.opacity = Math.random() * 0.8 + 0.2;
+            }
+            
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+                
+                // Strict boundary checking to prevent overflow
+                if (this.x < -10) this.x = canvas.width + 10;
+                if (this.x > canvas.width + 10) this.x = -10;
+                if (this.y < -10) this.y = canvas.height + 10;
+                if (this.y > canvas.height + 10) this.y = -10;
+            }
+            
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius + 2, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 215, 0, ${this.opacity * 0.3})`;
+                ctx.fill();
+                
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 215, 0, ${this.opacity})`;
+                ctx.fill();
+            }
+        }
+        
+        function createParticles() {
+            const particleCount = window.innerWidth < 768 ? 40 : 80;
+            particles = [];
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+        
+        function drawConnections() {
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    const dx = particles[i].x - particles[j].x;
+                    const dy = particles[i].y - particles[j].y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+                    
+                    if (distance < 120) {
+                        const opacity = (120 - distance) / 120 * 0.4;
+                        
+                        // Ensure lines don't extend beyond canvas boundaries
+                        if (particles[i].x >= 0 && particles[i].x <= canvas.width &&
+                            particles[j].x >= 0 && particles[j].x <= canvas.width &&
+                            particles[i].y >= 0 && particles[i].y <= canvas.height &&
+                            particles[j].y >= 0 && particles[j].y <= canvas.height) {
+                            
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(255, 255, 255, ${opacity})`;
+                            ctx.lineWidth = 1;
+                            ctx.stroke();
+                            
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(255, 215, 0, ${opacity * 0.3})`;
+                            ctx.lineWidth = 1.5;
+                            ctx.stroke();
+                        }
+                    }
+                }
+            }
+        }
+        
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            particles.forEach(particle => {
+                particle.update();
+                particle.draw();
+            });
+            
+            drawConnections();
+            
+            animationFrameId = requestAnimationFrame(animate);
+        }
+        
+        resizeCanvas();
+        createParticles();
+        animate();
+        
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            createParticles();
+        });
+        
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                cancelAnimationFrame(animationFrameId);
+            } else {
+                animate();
+            }
+        });
+    }
+
+    // Initialize all effects
+    document.addEventListener('DOMContentLoaded', function() {
+        initParticles();
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+                const icon = mobileMenuButton.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            });
+            
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuButton.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                });
+            });
+        }
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -100px 0px' });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.8s, transform 0.8s';
+            observer.observe(section);
+        });
+    });
+</script>
+
+</body>
+</html>
